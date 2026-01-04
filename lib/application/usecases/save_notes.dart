@@ -3,9 +3,11 @@ import '../../domain/repositories/note_repository.dart';
 
 class SaveNotes {
   final NoteRepository repository;
+
   SaveNotes(this.repository);
 
-  Future<void> execute(List<Note> notes) {
-    return repository.saveNotes(notes);
+  /// ノートのリストを保存する
+  Future<void> execute(List<Note> notes) async {
+    await repository.saveNotes(notes);
   }
 }

@@ -35,7 +35,7 @@ class NoteList extends StatelessWidget {
                 final note = notes[index];
                 return Material(
                   color: selectedNote?.id == note.id
-                      ? settings.editorBackground.withOpacity(0.5) // 選択時は少し明るく
+                      ? settings.editorBackground.withOpacity(0.7) // 選択時は少し明るく
                       : Colors.transparent,
                   child: InkWell(
                     onTap: () => onSelect(note),

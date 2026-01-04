@@ -33,6 +33,15 @@ class _NoteEditorState extends State<NoteEditor> {
   }
 
   @override
+  void didUpdateWidget(covariant NoteEditor oldWidget) {
+    super.didUpdateWidget(oldWidget);
+
+    if (oldWidget.note.id != widget.note.id) {
+      contentController.text = widget.note.content;
+    }
+  }
+
+  @override
   void dispose() {
     contentController.dispose();
     super.dispose();

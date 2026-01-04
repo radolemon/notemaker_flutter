@@ -48,6 +48,7 @@ class _NotePageState extends State<NotePage> {
             flex: 1,
             child: NoteList(
               notes: widget.controller.notes,
+              selectedNote: selectedNote,
               onSelect: (note) => setState(() => selectedNote = note),
               onAdd: () => setState(() => widget.controller.addNote()),
               onDelete: (note) {
